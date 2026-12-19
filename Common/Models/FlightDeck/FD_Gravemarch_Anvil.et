@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "E09E192759930848"
+ components {
+  MeshObject "{0F2C9ADA717E86B0}" {
+   Object "{5D2511507E482107}Common/Models/FlightDeck/FD_Gravemarch_Anvil.xob"
+  }
+  Hierarchy "{67B92CC7A01AA463}" {
+  }
+ }
+}

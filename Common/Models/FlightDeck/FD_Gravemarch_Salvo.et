@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "DE6863E8D57890FD"
+ components {
+  MeshObject "{C2C2AC0BB5B850C7}" {
+   Object "{619939C4A26C5C9F}Common/Models/FlightDeck/FD_Gravemarch_Salvo.xob"
+  }
+  Hierarchy "{5D2B391F09ED9595}" {
+  }
+ }
+}

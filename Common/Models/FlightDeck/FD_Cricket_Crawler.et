@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "87E8F7D207B410E4"
+ components {
+  MeshObject "{D8159EB09BC88074}" {
+   Object "{1807BB40C0129E05}Common/Models/FlightDeck/FD_Cricket_Crawler.xob"
+  }
+  Hierarchy "{F8629D8496763ACB}" {
+  }
+ }
+}

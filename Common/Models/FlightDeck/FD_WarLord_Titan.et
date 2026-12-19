@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "73A9F5ECD2472234"
+ components {
+  MeshObject "{E71DCF7BEB3DAE9A}" {
+   Object "{D786D792106794F0}Common/Models/FlightDeck/FD_WarLord_Titan.xob"
+  }
+  Hierarchy "{3F5392C31B892B0F}" {
+  }
+ }
+}

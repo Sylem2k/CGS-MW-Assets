@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "414F0206EFD649FD"
+ components {
+  MeshObject "{F5F79216D9836D02}" {
+   Object "{94289EDF88B748E8}Common/Models/FlightDeck/FD_Gravemarch_Gun.xob"
+  }
+  Hierarchy "{001801F53673089B}" {
+  }
+ }
+}

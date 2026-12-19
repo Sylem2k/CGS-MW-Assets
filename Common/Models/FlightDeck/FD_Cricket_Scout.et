@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "72A68F5CD9702CA6"
+ components {
+  MeshObject "{8E28E6E716B4C62D}" {
+   Object "{ACC3BD4C490693B0}Common/Models/FlightDeck/FD_Cricket_Scout.xob"
+  }
+  Hierarchy "{A1DDED0651AB9294}" {
+  }
+ }
+}

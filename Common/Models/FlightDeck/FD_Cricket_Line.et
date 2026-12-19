@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "FEA292C390C68163"
+ components {
+  MeshObject "{A0D052B6CC5CAF84}" {
+   Object "{F8385D2C260E5537}Common/Models/FlightDeck/FD_Cricket_Line.xob"
+  }
+  Hierarchy "{A5DA64D8CE9C214D}" {
+  }
+ }
+}

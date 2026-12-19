@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "5475E433BEE882AE"
+ components {
+  MeshObject "{6FD5BD28CB10D4E1}" {
+   Object "{6B735CE651996AA5}Common/Models/FlightDeck/FD_Hamer_Skimmer.xob"
+  }
+  Hierarchy "{0D3AA49C890752C2}" {
+  }
+ }
+}

@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "3D66420AA1C70632"
+ components {
+  MeshObject "{F49B993003DF75A1}" {
+   Object "{21E41FE5B7DA6340}Common/Models/FlightDeck/FD_Judiciar_Breach.xob"
+  }
+  Hierarchy "{BEA214396603634A}" {
+  }
+ }
+}

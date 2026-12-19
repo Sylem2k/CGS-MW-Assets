@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "5B0679650E0805C8"
+ components {
+  MeshObject "{139EFFED8749ED0E}" {
+   Object "{D87638F2B5422639}Common/Models/FlightDeck/FD_Judiciar_Salvo.xob"
+  }
+  Hierarchy "{8D641E1D5058584E}" {
+  }
+ }
+}

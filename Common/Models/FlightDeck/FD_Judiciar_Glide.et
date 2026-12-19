@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "96ECC2B967BDC1FF"
+ components {
+  MeshObject "{DC49B102A9AD98BA}" {
+   Object "{CAD1D586320E368A}Common/Models/FlightDeck/FD_Judiciar_Glide.xob"
+  }
+  Hierarchy "{C71501E5F8F7F682}" {
+  }
+ }
+}

@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "8869E010C100A3D2"
+ components {
+  MeshObject "{1F4AB1C33F6DCDC7}" {
+   Object "{42E962A25D6505DF}Common/Models/FlightDeck/FD_Warden_Salvo.xob"
+  }
+  Hierarchy "{643FACA15C1FE76F}" {
+  }
+ }
+}

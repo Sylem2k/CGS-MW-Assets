@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "D971A23CFDC460FB"
+ components {
+  MeshObject "{F3415DBBE12A2C1D}" {
+   Object "{FBA300404675B142}Common/Models/FlightDeck/FD_Prototype_01.xob"
+  }
+  Hierarchy "{AA2CAA396F51863C}" {
+  }
+ }
+}

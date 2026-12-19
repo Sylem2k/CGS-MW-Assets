@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "ACB25212131C1370"
+ components {
+  MeshObject "{197D33A9FAD33BE6}" {
+   Object "{2C5F4F03A868A6A1}Common/Models/FlightDeck/FD_Judiciar_Gun.xob"
+  }
+  Hierarchy "{B79BA2AF64D8361F}" {
+  }
+ }
+}

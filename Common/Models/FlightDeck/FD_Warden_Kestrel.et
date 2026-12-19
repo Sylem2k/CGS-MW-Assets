@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "2AE4E93C2C7C16E0"
+ components {
+  MeshObject "{C83FE0D8D176C822}" {
+   Object "{2161511160129420}Common/Models/FlightDeck/FD_Warden_Kestrel.xob"
+  }
+  Hierarchy "{FEE51DD68D40DE49}" {
+  }
+ }
+}

@@ -1,0 +1,5 @@
+MatPBRBasic {
+ BCRMap "{F883921007B3D119}Common/Models/FlightDeck/Deck_BCR.edds"
+ NMOMap "{5877D0FECAE1ECA7}Common/Models/FlightDeck/Deck_NMO.edds"
+ EmissiveMap "{CA936EC6574EC8A6}Common/Models/FlightDeck/Deck_EM.edds"
+}
