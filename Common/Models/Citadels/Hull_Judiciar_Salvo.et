@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "41A14631E06BA3CC"
+ components {
+  MeshObject "{D5CC52CBD7E4BFDD}" {
+   Object "{1196FAB10D6DA9F1}Common/Models/Citadels/Hull_Judiciar_Salvo.xob"
+  }
+  RplComponent "{04436B4CCA14C284}" {
+  }
+  Hierarchy "{587AE11F1C429FCA}" {
+  }
+ }
+}

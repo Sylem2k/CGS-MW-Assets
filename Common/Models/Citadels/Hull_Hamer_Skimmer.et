@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "8AABE17682B1DB7F"
+ components {
+  MeshObject "{5AFE032B7C2AD026}" {
+   Object "{03DFE7DEC45D913C}Common/Models/Citadels/Hull_Hamer_Skimmer.xob"
+  }
+  RplComponent "{DF8196063DD4AD5C}" {
+  }
+  Hierarchy "{06F01FB412E1F538}" {
+  }
+ }
+}

@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "3BFD4215149C10F5"
+ components {
+  MeshObject "{685A1ECE16E58D45}" {
+   Object "{67ABFB6758107B4E}Common/Models/Citadels/Hull_Prototype_01.xob"
+  }
+  RplComponent "{270D03C2B7BEBCBF}" {
+  }
+  Hierarchy "{53A08354F1382188}" {
+  }
+ }
+}

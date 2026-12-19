@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "A96133970EBF204A"
+ components {
+  MeshObject "{A528C7B7E7485F28}" {
+   Object "{B83F39FB80DD6246}Common/Models/Citadels/Hull_Judiciar_Breach.xob"
+  }
+  RplComponent "{7370A61FAF81B334}" {
+  }
+  Hierarchy "{C8D475CD8E69DE16}" {
+  }
+ }
+}

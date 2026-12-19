@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "F34390C5B63C4C01"
+ components {
+  MeshObject "{A40CF24AF55E0911}" {
+   Object "{257EECF07212644E}Common/Models/Citadels/Hull_Judiciar_Gun.xob"
+  }
+  RplComponent "{26D26F1161B4EB7F}" {
+  }
+  Hierarchy "{28E5C25C337780E2}" {
+  }
+ }
+}

@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "50250E45DFA4231F"
+ components {
+  MeshObject "{576A26EF986D61B7}" {
+   Object "{D383F5963A9ECBDB}Common/Models/Citadels/Hull_Cricket_Crawler.xob"
+  }
+  RplComponent "{AFBFF5C57567A89A}" {
+  }
+  Hierarchy "{B5743F5292DB13B6}" {
+  }
+ }
+}

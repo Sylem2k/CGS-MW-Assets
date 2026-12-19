@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "7A65DC3554E1D197"
+ components {
+  MeshObject "{A94BF05A6F0A191B}" {
+   Object "{12826EA74D1EC169}Common/Models/Citadels/Hull_Gravemarch_Anvil.xob"
+  }
+  RplComponent "{7DEF8988772E5AED}" {
+  }
+  Hierarchy "{F902BC8B28D5FA6A}" {
+  }
+ }
+}

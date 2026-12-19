@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "3E1753E506740CB1"
+ components {
+  MeshObject "{FC0AC9AA9512E9AC}" {
+   Object "{AC9B1C819C494ACF}Common/Models/Citadels/Hull_Judiciar_Glide.xob"
+  }
+  RplComponent "{8D7243477FD7EBD7}" {
+  }
+  Hierarchy "{64D8F5EF83E0862E}" {
+  }
+ }
+}

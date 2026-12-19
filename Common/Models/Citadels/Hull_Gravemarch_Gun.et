@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "4224558404977E93"
+ components {
+  MeshObject "{2897D2ACCD0CAC71}" {
+   Object "{D1ED1C91AFF3D575}Common/Models/Citadels/Hull_Gravemarch_Gun.xob"
+  }
+  RplComponent "{12844DB67C897754}" {
+  }
+  Hierarchy "{9E713069A79EB54C}" {
+  }
+ }
+}

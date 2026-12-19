@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "F792DC3A08F3DE81"
+ components {
+  MeshObject "{D94F51C116ECC11F}" {
+   Object "{7545FF4B1942C904}Common/Models/Citadels/Hull_Warden_Bastion.xob"
+  }
+  RplComponent "{920DB8E1ECB24181}" {
+  }
+  Hierarchy "{325F3914048B4E69}" {
+  }
+ }
+}

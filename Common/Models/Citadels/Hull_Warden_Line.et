@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "CCFB9D1B1CCB4AC9"
+ components {
+  MeshObject "{9BBDFB874A226659}" {
+   Object "{0B64CB7C8C76EAD7}Common/Models/Citadels/Hull_Warden_Line.xob"
+  }
+  RplComponent "{3181E3B0CDC39342}" {
+  }
+  Hierarchy "{ED75099C4B9B6982}" {
+  }
+ }
+}

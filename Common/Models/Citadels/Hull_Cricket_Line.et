@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "637247B0F9E5AE64"
+ components {
+  MeshObject "{8BD383D91E014E5A}" {
+   Object "{BF582AF0386158FF}Common/Models/Citadels/Hull_Cricket_Line.xob"
+  }
+  RplComponent "{E031FBB23B78AD47}" {
+  }
+  Hierarchy "{A8BB748AE8C04DAE}" {
+  }
+ }
+}

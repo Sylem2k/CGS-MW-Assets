@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "61BA7BE246A984E6"
+ components {
+  MeshObject "{5AD468606936F8CA}" {
+   Object "{14E528C120BE2831}Common/Models/Citadels/Hull_Warden_Kestrel.xob"
+  }
+  RplComponent "{FE076FEA3844765A}" {
+  }
+  Hierarchy "{2D5B669D7E1413F4}" {
+  }
+ }
+}

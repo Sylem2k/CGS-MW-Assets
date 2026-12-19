@@ -1,0 +1,12 @@
+GenericEntity {
+ ID "091C1FAA575C741A"
+ components {
+  MeshObject "{2EB96447B36C214E}" {
+   Object "{906EC43BF8724637}Common/Models/Citadels/Hull_Gravemarch_Salvo.xob"
+  }
+  RplComponent "{6C7BD2EF31981FC5}" {
+  }
+  Hierarchy "{8A61D8F0725E06B5}" {
+  }
+ }
+}
