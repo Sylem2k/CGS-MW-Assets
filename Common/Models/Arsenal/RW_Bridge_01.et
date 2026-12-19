@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "ECEEFA73D38AD07D"
+ components {
+  MeshObject "{13F4D5320C5E9C6E}" {
+   Object "{E8F66857C089C97C}Common/Models/Arsenal/RW_Bridge_01.xob"
+  }
+  Hierarchy "{EF4FBDFB1ED5774F}" {
+  }
+ }
+}
