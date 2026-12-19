@@ -1,0 +1,27 @@
+GenericEntity {
+ ID "FFB0E81779635664"
+ components {
+  MeshObject "{C62C000000020103}" {
+   Object "{8619EF4562478B74}Common/Models/LightFleet/LF_Cricket.xob"
+  }
+  RigidBody "{6B7CA1BF01E50001}" {
+   Gravity 0
+   Geometries {
+    PhysicsBoxGeometry BodyCollider {
+     LayerPreset "VehicleFireView"
+     Offset 0 0.445 -0.04
+     Extents 2.36 1.29 2.74
+    }
+    PhysicsBoxGeometry CrewCab {
+     LayerPreset "VehicleFireView"
+     Offset 0 1.57 -0.14
+     Extents 1.82 0.96 2.07
+    }
+   }
+  }
+  RplComponent "{C62D000000020103}" {
+  }
+  Hierarchy "{C62E000000020103}" {
+  }
+ }
+}

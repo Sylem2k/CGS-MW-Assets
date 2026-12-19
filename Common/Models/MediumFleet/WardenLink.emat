@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{C45F087F554022BF}Common/Models/MediumFleet/Field_Link_BCR.edds"
+ NMOMap "{BBCD256C1F0F47D8}Common/Models/MediumFleet/Field_Link_NMO.edds"
+}

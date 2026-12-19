@@ -1,0 +1,22 @@
+GenericEntity {
+ ID "DC8ADC866017AA27"
+ components {
+  MeshObject "{C62C000000020103}" {
+   Object "{9B91C038A5D2ECA7}Common/Models/AssaultFleet/AF_Skirt.xob"
+  }
+  RigidBody "{AF51D4C8B3300010}" {
+   Gravity 0
+   Geometries {
+    PhysicsBoxGeometry Bridge {
+     LayerPreset "VehicleFireView"
+     Offset 0 -0.55 0
+     Extents 4.8 0.72 4.9
+    }
+   }
+  }
+  RplComponent "{C62D000000020103}" {
+  }
+  Hierarchy "{C62E000000020103}" {
+  }
+ }
+}

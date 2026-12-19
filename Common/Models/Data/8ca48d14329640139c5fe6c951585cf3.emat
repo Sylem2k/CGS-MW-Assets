@@ -1,5 +1,7 @@
 MatPBRBasic {
  AllowUserAlphaBias 1
  DisableUserAphaInShadow 1
- BCRMap "{30886E78E6DCB255}textures/su_s_13_rocket_c.edds"
+ Color 0.22 0.245 0.257 1
+ RoughnessScale 0.54
+ MetalnessScale 0.38
 }

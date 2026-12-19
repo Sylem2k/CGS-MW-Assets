@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "D71757988E57BFC7"
+ components {
+  MeshObject "{C62C000000020103}" {
+   Object "{96AB4384BDF4B8C2}Common/Models/MediumFleet/MF_Blade.xob"
+  }
+  Hierarchy "{C62E000000020103}" {
+  }
+ }
+}

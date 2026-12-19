@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{746D1C5B781DA293}Common/Models/HeavyFleet/Field_Glide_BCR.edds"
+ NMOMap "{CD0F8DFABD0771FB}Common/Models/HeavyFleet/Field_Glide_NMO.edds"
+}

@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "CD483ED8B60374E5"
+ components {
+  MeshObject "{C62C000000020103}" {
+   Object "{16FFBBC1939AF270}Common/Models/AssaultFleet/AF_Cleat.xob"
+  }
+  Hierarchy "{C62E000000020103}" {
+  }
+ }
+}

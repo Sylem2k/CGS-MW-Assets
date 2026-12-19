@@ -1,0 +1,47 @@
+GenericEntity {
+ ID "329FB64C9E156DF0"
+ components {
+  MeshObject "{C62C000000020103}" {
+   Object "{B9DD79DBF4FE6547}Common/Models/MediumFleet/MF_Kestrel.xob"
+  }
+  RigidBody "{6B7CA1BF01E50002}" {
+   Gravity 0
+   Geometries {
+    PhysicsBoxGeometry BodyCollider {
+     LayerPreset "VehicleFireView"
+     Offset 0 0.65 -0.07
+     Extents 2.26 1.76 3.18
+    }
+    PhysicsBoxGeometry CrewCab {
+     LayerPreset "VehicleFireView"
+     Offset 0 2.12 -0.22
+     Extents 1.82 1.13 2.32
+    }
+    PhysicsBoxGeometry ShoulderL {
+     LayerPreset "VehicleFireView"
+     Offset -1.71 1.82 -0.177
+     Extents 1.19 0.604 1.87
+    }
+    PhysicsBoxGeometry PodL {
+     LayerPreset "VehicleFireView"
+     Offset -1.77 1.04 0.04
+     Extents 0.8 1.06 1.82
+    }
+    PhysicsBoxGeometry ShoulderR {
+     LayerPreset "VehicleFireView"
+     Offset 1.71 1.82 -0.177
+     Extents 1.19 0.604 1.87
+    }
+    PhysicsBoxGeometry PodR {
+     LayerPreset "VehicleFireView"
+     Offset 1.77 1.04 0.04
+     Extents 0.8 1.06 1.82
+    }
+   }
+  }
+  RplComponent "{C62D000000020103}" {
+  }
+  Hierarchy "{C62E000000020103}" {
+  }
+ }
+}

@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{7330F6B086E785A8}Common/Models/AssaultFleet/Field_Plenum_BCR.edds"
+ NMOMap "{96F643A94F144A83}Common/Models/AssaultFleet/Field_Plenum_NMO.edds"
+}

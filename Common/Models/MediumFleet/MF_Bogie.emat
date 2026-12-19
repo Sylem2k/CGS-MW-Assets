@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{FA7F7F41892A86CB}Common/Models/MediumFleet/Field_Bogie_BCR.edds"
+ NMOMap "{A7C0DD9D2DA006FA}Common/Models/MediumFleet/Field_Bogie_NMO.edds"
+}

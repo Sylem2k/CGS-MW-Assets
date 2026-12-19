@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{704C40DC05C54D99}Common/Models/LightFleet/Field_Prototype_BCR.edds"
+ NMOMap "{39D7650E14B4FF5A}Common/Models/LightFleet/Field_Prototype_NMO.edds"
+}

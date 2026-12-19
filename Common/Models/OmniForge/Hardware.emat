@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{67DE45966C408ADA}Common/Models/OmniForge/Field_Hardware_BCR.edds"
+ NMOMap "{F1F8168AFCD8CC6C}Common/Models/OmniForge/Field_Hardware_NMO.edds"
+}

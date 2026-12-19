@@ -1,0 +1,15 @@
+MatPBRBasicGlass {
+ Diffuse 0.028 0.092 0.117 1
+ ZWrite 0
+ Cull none
+ Sort translucent
+ CastShadow 0
+ NoDecals 1
+ AlphaMul 0.085
+ BlendMode AlphaBlend
+ RoughnessScale 0.17
+ MetalnessScale 0
+ FresnelPower 9
+ RefractionIntensity 0.001
+ SurfaceProperties "{3DC7C8A918E3F4A5}Common/Materials/Game/glass.gamemat"
+}

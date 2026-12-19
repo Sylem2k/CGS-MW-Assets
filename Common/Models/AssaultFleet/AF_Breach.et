@@ -1,0 +1,57 @@
+GenericEntity {
+ ID "A642F2CC67E2FBBD"
+ components {
+  MeshObject "{C62C000000020103}" {
+   Object "{57E67AA786D72D4C}Common/Models/AssaultFleet/AF_Breach.xob"
+  }
+  RigidBody "{6B7CA1BF01E50002}" {
+   Gravity 0
+   Geometries {
+    PhysicsBoxGeometry BodyCollider {
+     LayerPreset "VehicleFireView"
+     Offset 0 0.58 -0.18
+     Extents 2.55 1.69 4.05
+    }
+    PhysicsBoxGeometry CrewCab {
+     LayerPreset "VehicleFireView"
+     Offset 0 1.791 -0.38
+     Extents 1.66 1.24 3.41
+    }
+    PhysicsBoxGeometry ShoulderL {
+     LayerPreset "VehicleFireView"
+     Offset -1.52 1.26 -0.12
+     Extents 1.46 2.32 4.24
+    }
+    PhysicsBoxGeometry PodL {
+     LayerPreset "VehicleFireView"
+     Offset -2.93 1.08 -0.21
+     Extents 1.38 1.75 3.98
+    }
+    PhysicsBoxGeometry RadiatorL {
+     LayerPreset "VehicleFireView"
+     Offset -2.36 2.38 -2.01
+     Extents 1.06 1.17 1.09
+    }
+    PhysicsBoxGeometry ShoulderR {
+     LayerPreset "VehicleFireView"
+     Offset 1.52 1.26 -0.12
+     Extents 1.46 2.32 4.24
+    }
+    PhysicsBoxGeometry PodR {
+     LayerPreset "VehicleFireView"
+     Offset 2.93 1.08 -0.21
+     Extents 1.38 1.75 3.98
+    }
+    PhysicsBoxGeometry RadiatorR {
+     LayerPreset "VehicleFireView"
+     Offset 2.36 2.38 -2.01
+     Extents 1.06 1.17 1.09
+    }
+   }
+  }
+  RplComponent "{C62D000000020103}" {
+  }
+  Hierarchy "{C62E000000020103}" {
+  }
+ }
+}

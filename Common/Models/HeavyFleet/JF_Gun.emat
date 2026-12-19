@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{75C0E8D2314633E4}Common/Models/HeavyFleet/Field_Gun_BCR.edds"
+ NMOMap "{8C06453BBBC478D1}Common/Models/HeavyFleet/Field_Gun_NMO.edds"
+}

@@ -1,0 +1,57 @@
+GenericEntity {
+ ID "90A6FA6CC26B3F4D"
+ components {
+  MeshObject "{C62C000000020103}" {
+   Object "{FF354C099D0466E4}Common/Models/MediumFleet/MF_Salvo.xob"
+  }
+  RigidBody "{6B7CA1BF01E50002}" {
+   Gravity 0
+   Geometries {
+    PhysicsBoxGeometry BodyCollider {
+     LayerPreset "VehicleFireView"
+     Offset 0 0.65 -0.07
+     Extents 2.26 1.76 3.18
+    }
+    PhysicsBoxGeometry CrewCab {
+     LayerPreset "VehicleFireView"
+     Offset 0 2.01 -0.22
+     Extents 1.82 1.13 2.32
+    }
+    PhysicsBoxGeometry Rack {
+     LayerPreset "VehicleFireView"
+     Offset 1.53 2.985 -0.619
+     Extents 1.21 1.16 1.97
+    }
+    PhysicsBoxGeometry Chin {
+     LayerPreset "VehicleFireView"
+     Offset 0 0.64 1.75
+     Extents 1.4 1.05 0.66
+    }
+    PhysicsBoxGeometry ShoulderL {
+     LayerPreset "VehicleFireView"
+     Offset -1.71 1.82 -0.177
+     Extents 1.19 0.604 1.87
+    }
+    PhysicsBoxGeometry PodL {
+     LayerPreset "VehicleFireView"
+     Offset -1.77 1.23 -0.29
+     Extents 0.8 0.65 1.13
+    }
+    PhysicsBoxGeometry ShoulderR {
+     LayerPreset "VehicleFireView"
+     Offset 1.71 1.82 -0.177
+     Extents 1.19 0.604 1.87
+    }
+    PhysicsBoxGeometry PodR {
+     LayerPreset "VehicleFireView"
+     Offset 1.77 1.23 -0.29
+     Extents 0.8 0.65 1.13
+    }
+   }
+  }
+  RplComponent "{C62D000000020103}" {
+  }
+  Hierarchy "{C62E000000020103}" {
+  }
+ }
+}
